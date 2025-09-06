@@ -1,0 +1,2 @@
+# prebuilts
+模拟Android项目下的prebuilts子模块仓库
